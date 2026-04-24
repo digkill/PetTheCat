@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://cwskcistfdnwn"]
+
+[ext_resource type="Script" uid="uid://bp6xqgnh2h0ar" path="res://scripts/game_root.gd" id="1_8v2q3"]
+[ext_resource type="PackedScene" uid="uid://emxjgsc33jf5" path="res://assets/models/rooms/room_blank.glb" id="2_room"]
+[ext_resource type="PackedScene" uid="uid://c7gkqd437guk8" path="res://assets/models/env/skybox.glb" id="3_sky"]
+[ext_resource type="PackedScene" uid="uid://b7wvi1ugnmltn" path="res://assets/models/cats/cat.glb" id="4_cat"]
+[ext_resource type="PackedScene" uid="uid://dwlbmp1x8g1cp" path="res://assets/models/the_hand.glb" id="5_hand"]
+
+[sub_resource type="Environment" id="Environment_1"]
+background_color = Color(0.68, 0.82, 1, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.93, 0.96, 1, 1)
+ambient_light_energy = 0.42
+tonemap_mode = 2
+tonemap_exposure = 0.85
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cat"]
+radius = 0.35
+height = 0.9
+
+[node name="GameRoot" type="Node3D" unique_id=625554632]
+script = ExtResource("1_8v2q3")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1599328978]
+environment = SubResource("Environment_1")
+
+[node name="MainCamera" type="Camera3D" parent="." unique_id=1597915868]
+transform = Transform3D(0.99999976, 0.00052079326, 0.000501853, -0.0005206623, 0.9999998, -0.0002583125, -0.00050198886, 0.00025804836, 0.99999976, 0, 0, 0)
+current = true
+fov = 40.0
+far = 400.0
+
+[node name="RoomRoot" type="Node3D" parent="." unique_id=2102313439]
+
+[node name="RoomModel" parent="RoomRoot" unique_id=484005123 instance=ExtResource("2_room")]
+
+[node name="SkyboxRoot" type="Node3D" parent="." unique_id=49334863]
+
+[node name="SkyboxModel" parent="SkyboxRoot" unique_id=758205865 instance=ExtResource("3_sky")]
+
+[node name="CatPivot" type="Node3D" parent="." unique_id=1543840755]
+
+[node name="CatModel" parent="CatPivot" unique_id=888202252 instance=ExtResource("4_cat")]
+
+[node name="CatCollider" type="Area3D" parent="CatPivot" unique_id=1072129129]
+
+[node name="CatCollisionShape" type="CollisionShape3D" parent="CatPivot/CatCollider" unique_id=2133006918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("CapsuleShape3D_cat")
+
+[node name="HandRoot" type="Node3D" parent="." unique_id=1539164195]
+transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0, 0, 0)
+
+[node name="HandModel" parent="HandRoot" unique_id=1129638650 instance=ExtResource("5_hand")]
+
+[node name="BuildGridRoot" type="Node3D" parent="."]
+
+[node name="BuildPreviewRoot" type="Node3D" parent="."]
+
+[node name="PlacedFurnitureRoot" type="Node3D" parent="."]
+
+[node name="CommandIndicatorRoot" type="Node3D" parent="."]
+
+[node name="PerchMarkers" type="Node3D" parent="." unique_id=532497617]
+
+[node name="ForbiddenZones" type="Node3D" parent="." unique_id=1535208956]
