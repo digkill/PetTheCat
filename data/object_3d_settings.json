@@ -1,0 +1,97 @@
+{
+	"hand": {
+		"scale": 0.05
+	},
+	"objects": {
+		"res://assets/models/objects/bowl.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 1
+		},
+		"res://assets/models/objects/Waterbowl Cat.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 1
+		},
+		"res://assets/models/objects/cat_litter_box.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 6
+		},
+		"res://assets/models/objects/carton_box.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 1.5
+		},
+		"res://assets/models/objects/antique_cat_table.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 5
+		},
+		"res://assets/models/objects/couch.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 1
+		},
+		"res://assets/models/objects/donut_pet_bed.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 3
+		},
+		"res://assets/models/objects/organic_wood_bookcase.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 6
+		},
+		"res://assets/models/objects/scratching_post_for_cats.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 0.02
+		},
+		"res://assets/models/objects/scratched_up_cat_tower.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 0.02
+		},
+		"res://assets/models/objects/toy_black_cat_lowpoly.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 6
+		},
+		"res://assets/models/objects/cat_toy_-_fish.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 8
+		},
+		"res://assets/models/objects/Cat Toy Roller Turntable.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 8
+		},
+		"res://assets/models/objects/denim_whale_plush.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 6
+		},
+		"res://assets/models/objects/cat_food_can.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 1
+		},
+		"res://assets/models/objects/fish.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 5
+		},
+		"res://assets/models/objects/poo.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 3
+		},
+		"res://assets/models/lawn.glb": {
+			"position": [0, 0, 0],
+			"rotation_degrees": [0, 0, 0],
+			"scale": 1
+		}
+	}
+}

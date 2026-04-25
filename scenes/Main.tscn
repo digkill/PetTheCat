@@ -7,12 +7,12 @@
 [ext_resource type="PackedScene" uid="uid://dwlbmp1x8g1cp" path="res://assets/models/the_hand.glb" id="5_hand"]
 
 [sub_resource type="Environment" id="Environment_1"]
-background_color = Color(0.68, 0.82, 1, 1)
+background_color = Color(0.62, 0.65, 0.72, 1)
 ambient_light_source = 2
-ambient_light_color = Color(0.93, 0.96, 1, 1)
-ambient_light_energy = 0.42
-tonemap_mode = 2
-tonemap_exposure = 0.85
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 1
+tonemap_mode = 0
+tonemap_exposure = 0.78
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cat"]
 radius = 0.35
@@ -34,18 +34,22 @@ far = 400.0
 
 [node name="RoomModel" parent="RoomRoot" unique_id=484005123 instance=ExtResource("2_room")]
 
+[node name="SurroundingLawnRoot" type="Node3D" parent="." unique_id=390527713]
+
 [node name="SkyboxRoot" type="Node3D" parent="." unique_id=49334863]
 
 [node name="SkyboxModel" parent="SkyboxRoot" unique_id=758205865 instance=ExtResource("3_sky")]
 
 [node name="CatPivot" type="Node3D" parent="." unique_id=1543840755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.056361817, 0)
 
 [node name="CatModel" parent="CatPivot" unique_id=888202252 instance=ExtResource("4_cat")]
 
 [node name="CatCollider" type="Area3D" parent="CatPivot" unique_id=1072129129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.055401623, 0)
 
 [node name="CatCollisionShape" type="CollisionShape3D" parent="CatPivot/CatCollider" unique_id=2133006918]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5687437, 0)
 shape = SubResource("CapsuleShape3D_cat")
 
 [node name="HandRoot" type="Node3D" parent="." unique_id=1539164195]
@@ -53,13 +57,13 @@ transform = Transform3D(0.15, 0, 0, 0, 0.15, 0, 0, 0, 0.15, 0, 0, 0)
 
 [node name="HandModel" parent="HandRoot" unique_id=1129638650 instance=ExtResource("5_hand")]
 
-[node name="BuildGridRoot" type="Node3D" parent="."]
+[node name="BuildGridRoot" type="Node3D" parent="." unique_id=1418281133]
 
-[node name="BuildPreviewRoot" type="Node3D" parent="."]
+[node name="BuildPreviewRoot" type="Node3D" parent="." unique_id=1955642559]
 
-[node name="PlacedFurnitureRoot" type="Node3D" parent="."]
+[node name="PlacedFurnitureRoot" type="Node3D" parent="." unique_id=1518578318]
 
-[node name="CommandIndicatorRoot" type="Node3D" parent="."]
+[node name="CommandIndicatorRoot" type="Node3D" parent="." unique_id=355231320]
 
 [node name="PerchMarkers" type="Node3D" parent="." unique_id=532497617]
 

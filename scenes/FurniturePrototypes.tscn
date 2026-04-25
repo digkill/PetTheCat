@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://do6lty35516n6"]
+
+[ext_resource type="PackedScene" uid="uid://byqfyj807wbjk" path="res://assets/models/objects/bowl.glb" id="1_bowl"]
+[ext_resource type="PackedScene" uid="uid://b7j6073fhfpby" path="res://assets/models/objects/antique_cat_table.glb" id="2_table"]
+[ext_resource type="PackedScene" uid="uid://fjet87lod53k" path="res://assets/models/objects/couch.glb" id="3_couch"]
+[ext_resource type="PackedScene" uid="uid://cylgocoyukwgs" path="res://assets/models/objects/cat_food_can.glb" id="4_food"]
+[ext_resource type="PackedScene" uid="uid://djyavlcm1bdu0" path="res://assets/models/lawn.glb" id="5_lawn"]
+[ext_resource type="PackedScene" uid="uid://c1bbfeqoalhi6" path="res://assets/models/objects/cat_coin.glb" id="6_coin"]
+[ext_resource type="PackedScene" uid="uid://dhy8013fekhap" path="res://assets/models/objects/skybox_skydays_3.glb" id="7_sky"]
+
+[node name="FurniturePrototypes" type="Node3D" unique_id=528543167]
+
+[node name="Bowl" parent="." unique_id=1333329095 instance=ExtResource("1_bowl")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -28, 0, 0)
+
+[node name="AntiqueCatTable" parent="." unique_id=386443406 instance=ExtResource("2_table")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -18, 0, 0)
+
+[node name="Couch" parent="." unique_id=898962724 instance=ExtResource("3_couch")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 3.1838188, 0)
+
+[node name="CatFoodCan" parent="." unique_id=570005336 instance=ExtResource("4_food")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="Lawn" parent="." unique_id=1016944973 instance=ExtResource("5_lawn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
+
+[node name="CatCoin" parent="." unique_id=1385756034 instance=ExtResource("6_coin")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 0)
+
+[node name="SkyboxProp" parent="." unique_id=1302862292 instance=ExtResource("7_sky")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -12)
